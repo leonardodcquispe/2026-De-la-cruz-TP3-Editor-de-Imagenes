@@ -108,7 +108,7 @@ La aplicación está configurada para conectarse a través del protocolo SMTP se
 ### 3.7 Enviar imagen por correo electrónico (Gmail)
 1. Presione **📧 Enviar Correo**, vaya a **Archivo** -> **Enviar por correo...** o presione `Ctrl + M`.
 2. En la ventana modal:
-   - Verifique el correo remitente (`tobiastrabajo2@gmail.com`).
+   - Verifique el correo remitente (`ljamierdelacruz@gmail.com`).
    - Seleccione el destinatario en el menú desplegable o escriba uno nuevo.
    - Complete el asunto, mensaje y el formato del adjunto (`PNG` o `JPEG`).
 3. Haga clic en **📤 ENVIAR POR GMAIL**.
